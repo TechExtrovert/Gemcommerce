@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #222;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background-color: #fff;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, auto);
+  align-items: center;
+  justify-items: center;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+.hero-img {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  width: 230px;
+}
+
+.hero-img img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* Feature positions */
+.top-left { grid-column: 1 / 2; grid-row: 1 / 2; }
+.top-right { grid-column: 3 / 4; grid-row: 1 / 2; }
+.bottom-left { grid-column: 1 / 2; grid-row: 3 / 4; }
+.bottom-right { grid-column: 3 / 4; grid-row: 3 / 4; }
+
+.feature {
+  max-width: 220px;
+}
+
+.feature .icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.cta {
+  background-color: #ff6b00;
+  color: white;
+  padding: 0.9rem 1.8rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cta:hover {
+  background-color: #e65a00;
+}
+
+.guarantee {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+
+/* NUTRITION SECTION */
+.nutrition {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background-color: #fafafa;
+  gap: 2rem;
+}
+
+.nutrition .text {
+  flex: 1 1 400px;
+}
+
+.nutrition .aage {
+  flex: 1 1 400px;
+}
+
+.nutrition img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.keypoints p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+/* DIGESTIVE SECTION */
+.digestive {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 2rem;
+  background-color: #fff;
+}
+
+.digestive .image, .digestive .text {
+  flex: 1 1 400px;
+}
+.ima{
+/*flex: 1 1 400px;*/
+border-radius: 50px;
+
+}
+.digestive img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* PREBIOTICS SECTION */
+.prebiotics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 2rem;
+  background-color: #fafafa;
+}
+
+.prebiotics .text, .prebiotics .image {
+  flex: 1 1 400px;
+}
+
+.prebiotics img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nutrition, .digestive, .prebiotics {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+}
